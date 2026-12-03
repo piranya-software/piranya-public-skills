@@ -11,6 +11,7 @@ The Site Management and Reporting guides are also bundled with their respective 
 
 - [Site Operations](products/site-operations.md): investigate issues, recorded job runs, logs and entity-change history.
 - [Integrations](products/integrations.md): discover supported reads and retrieve records from configured integrations.
+- [Order Fulfillment](products/order-fulfillment.md): find stored orders and inspect their recorded details without changing them.
 
 ## Contributors
 
